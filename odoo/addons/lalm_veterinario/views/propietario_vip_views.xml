@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- ===== PROPIETARIO VIP ===== -->
+
+    <!-- Tree View para Propietarios VIP -->
+    <record model="ir.ui.view" id="lalm_veterinario_propietario_vip_tree">
+      <field name="name">Propietario VIP - Tree</field>
+      <field name="model">lalm_veterinario.propietario.vip</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="nivel_vip"/>
+          <field name="descuento_vip"/>
+          <field name="telefono"/>
+        </tree>
+      </field>
+    </record>
+
+    <!-- Form View para Propietarios VIP -->
+    <record model="ir.ui.view" id="lalm_veterinario_propietario_vip_form">
+      <field name="name">Propietario VIP - Form</field>
+      <field name="model">lalm_veterinario.propietario.vip</field>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <h1><field name="name"/></h1>
+            <group>
+              <group>
+                <field name="dni"/>
+                <field name="telefono"/>
+                <field name="email"/>
+                <field name="ciudad"/>
+              </group>
+              <group>
+                <field name="nivel_vip"/>
+                <field name="descuento_vip"/>
+              </group>
+            </group>
+            <field name="direccion" placeholder="Dirección completa"/>
+            <field name="notas_vip" placeholder="Notas especiales para VIP"/>
+            <notebook>
+              <page string="Mascotas VIP">
+                <field name="mascota_vip_ids" mode="tree">
+                  <tree>
+                    <field name="name"/>
+                    <field name="especie"/>
+                    <field name="raza"/>
+                    <field name="peso"/>
+                  </tree>
+                </field>
+              </page>
+              <page string="Mascotas">
+                <field name="mascota_ids" mode="tree">
+                  <tree>
+                    <field name="name"/>
+                    <field name="especie"/>
+                    <field name="raza"/>
+                    <field name="peso"/>
+                  </tree>
+                </field>
+              </page>
+            </notebook>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <!-- Action para Propietarios VIP -->
+    <record model="ir.actions.act_window" id="lalm_veterinario_propietario_vip_action">
+      <field name="name">Propietarios VIP</field>
+      <field name="res_model">lalm_veterinario.propietario.vip</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menú para Propietarios VIP -->
+    <menuitem name="VIP" 
+          id="lalm_veterinario.menu_propietario_vip" 
+          parent="lalm_veterinario.menu_root" 
+          action="lalm_veterinario_propietario_vip_action"
+          groups="lalm_veterinario.group_vet_admin"
+          sequence="20"/>
+
+  </data>
+</odoo>

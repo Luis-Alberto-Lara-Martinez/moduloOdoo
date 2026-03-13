@@ -1,0 +1,213 @@
+<odoo>
+    <data>
+        <!-- ===== PROPIETARIOS ===== -->
+        <record id="propietario_demo_1" model="lalm_veterinario.propietario">
+            <field name="name">Juan Pérez García</field>
+            <field name="email">juan.perez@example.com</field>
+            <field name="telefono">623456789</field>
+            <field name="dni">12345678A</field>
+            <field name="direccion">Calle Principal 42, 3º B</field>
+            <field name="ciudad">Madrid</field>
+            <field name="codigo_postal">28001</field>
+        </record>
+
+        <record id="propietario_demo_2" model="lalm_veterinario.propietario">
+            <field name="name">María López Martínez</field>
+            <field name="email">maria.lopez@example.com</field>
+            <field name="telefono">634567890</field>
+            <field name="dni">87654321B</field>
+            <field name="direccion">Avenida del Parque 15</field>
+            <field name="ciudad">Barcelona</field>
+            <field name="codigo_postal">08002</field>
+        </record>
+
+        <record id="propietario_demo_3" model="lalm_veterinario.propietario">
+            <field name="name">Carlos Rodríguez Sánchez</field>
+            <field name="email">carlos.rodriguez@example.com</field>
+            <field name="telefono">645678901</field>
+            <field name="dni">11223344C</field>
+            <field name="direccion">Calle Secundaria 78</field>
+            <field name="ciudad">Valencia</field>
+            <field name="codigo_postal">46001</field>
+        </record>
+
+         <!-- ===== PROPIETARIOS VIP ===== -->
+        <record id="propietario_vip_demo_1" model="lalm_veterinario.propietario.vip">
+            <field name="name">Lucía Fernández Ruiz</field>
+            <field name="email">lucia.fernandez@example.com</field>
+            <field name="telefono">612345678</field>
+            <field name="dni">55511122A</field>
+            <field name="direccion">Calle VIP 1</field>
+            <field name="ciudad">Sevilla</field>
+            <field name="codigo_postal">41001</field>
+            <field name="es_vip">True</field>
+            <field name="nivel_vip">oro</field>
+            <field name="fecha_afiliacion_vip">2024-06-15</field>
+        </record>
+
+        <record id="propietario_vip_demo_2" model="lalm_veterinario.propietario.vip">
+            <field name="name">Raúl Gómez López</field>
+            <field name="email">raul.gomez@example.com</field>
+            <field name="telefono">698765432</field>
+            <field name="dni">66622233B</field>
+            <field name="direccion">Avenida VIP 2</field>
+            <field name="ciudad">Bilbao</field>
+            <field name="codigo_postal">48001</field>
+            <field name="es_vip">True</field>
+            <field name="nivel_vip">plata</field>
+            <field name="fecha_afiliacion_vip">2025-01-10</field>
+        </record>
+
+        <record id="propietario_vip_demo_3" model="lalm_veterinario.propietario.vip">
+            <field name="name">Ana Martínez Torres</field>
+            <field name="email">ana.martinez@example.com</field>
+            <field name="telefono">677889900</field>
+            <field name="dni">77733344C</field>
+            <field name="direccion">Plaza VIP 3</field>
+            <field name="ciudad">Granada</field>
+            <field name="codigo_postal">18001</field>
+            <field name="es_vip">True</field>
+            <field name="nivel_vip">bronce</field>
+            <field name="fecha_afiliacion_vip">2023-11-05</field>
+        </record>
+
+        <!-- ===== MASCOTAS ===== -->
+        <record id="mascota_demo_1" model="lalm_veterinario.mascota">
+            <field name="name">Max</field>
+            <field name="especie">perro</field>
+            <field name="raza">Labrador Retriever</field>
+            <field name="color">Dorado</field>
+            <field name="peso">32.5</field>
+            <field name="fecha_nacimiento">2020-03-15</field>
+            <field name="microchip">ES123456789012345</field>
+            <field name="estado">activo</field>
+            <field name="notas">Perro de raza grande, muy sociable. Alérgico a ciertos medicamentos.</field>
+            <field name="propietario_vip_id" ref="propietario_vip_demo_1"/>
+            <field name="foto" type="base64" file="lalm_veterinario/static/demo/mascota_demo_1.png"></field>
+        </record>
+
+        <record id="mascota_demo_2" model="lalm_veterinario.mascota">
+            <field name="name">Luna</field>
+            <field name="especie">gato</field>
+            <field name="raza">Persa</field>
+            <field name="color">Blanco</field>
+            <field name="peso">4.2</field>
+            <field name="fecha_nacimiento">2019-07-22</field>
+            <field name="microchip">ES234567890123456</field>
+            <field name="estado">activo</field>
+            <field name="notas">Gato de interior, requiere cuidados especiales de pelaje.</field>
+            <field name="propietario_id" ref="propietario_demo_2"/>
+            <field name="foto" type="base64" file="lalm_veterinario/static/demo/mascota_demo_2.png"></field>
+        </record>
+
+        <record id="mascota_demo_3" model="lalm_veterinario.mascota">
+            <field name="name">Tweety</field>
+            <field name="especie">ave</field>
+            <field name="raza">Canario</field>
+            <field name="color">Amarillo</field>
+            <field name="peso">0.025</field>
+            <field name="fecha_nacimiento">2021-11-10</field>
+            <field name="microchip">ES345678901234567</field>
+            <field name="estado">activo</field>
+            <field name="notas">Canario muy cantador. Alimentación especial en semillas.</field>
+            <field name="propietario_vip_id" ref="propietario_vip_demo_1"/>
+            <field name="foto" type="base64" file="lalm_veterinario/static/demo/mascota_demo_3.png"></field>
+        </record>
+
+        <record id="mascota_demo_4" model="lalm_veterinario.mascota">
+            <field name="name">Bolt</field>
+            <field name="especie">perro</field>
+            <field name="raza">Pastor Alemán</field>
+            <field name="color">Negro y Fuego</field>
+            <field name="peso">35.0</field>
+            <field name="fecha_nacimiento">2018-05-08</field>
+            <field name="microchip">ES456789012345678</field>
+            <field name="estado">activo</field>
+            <field name="notas">Perro de trabajo muy energético. Requiere ejercicio diario.</field>
+            <field name="propietario_id" ref="propietario_demo_3"/>
+            <field name="foto" type="base64" file="lalm_veterinario/static/demo/mascota_demo_4.png"></field>
+        </record>
+
+        <!-- ===== SERVICIOS ===== -->
+        <record id="servicio_demo_1" model="lalm_veterinario.servicio">
+            <field name="name">Consulta General</field>
+            <field name="codigo">CONS-001</field>
+            <field name="descripcion">Revisión general del estado de salud del animal</field>
+            <field name="precio">45.00</field>
+            <field name="duracion_minutos">30</field>
+            <field name="categoria">consulta</field>
+            <field name="activo">True</field>
+        </record>
+
+        <record id="servicio_demo_2" model="lalm_veterinario.servicio">
+            <field name="name">Vacuna Trivalente (Perros)</field>
+            <field name="codigo">VAC-001</field>
+            <field name="descripcion">Vacunación contra parvovirus, moquillo y rabia</field>
+            <field name="precio">55.00</field>
+            <field name="duracion_minutos">15</field>
+            <field name="categoria">vacuna</field>
+            <field name="activo">True</field>
+        </record>
+
+        <record id="servicio_demo_3" model="lalm_veterinario.servicio">
+            <field name="name">Limpieza Dental</field>
+            <field name="codigo">GEST-001</field>
+            <field name="descripcion">Limpieza profesional de dientes y eliminación de sarro</field>
+            <field name="precio">120.00</field>
+            <field name="duracion_minutos">60</field>
+            <field name="categoria">estetica</field>
+            <field name="activo">True</field>
+        </record>
+
+        <record id="servicio_demo_4" model="lalm_veterinario.servicio">
+            <field name="name">Baño y Peluquería</field>
+            <field name="codigo">EST-001</field>
+            <field name="descripcion">Baño, secado y arreglo de manto</field>
+            <field name="precio">80.00</field>
+            <field name="duracion_minutos">90</field>
+            <field name="categoria">estetica</field>
+            <field name="activo">True</field>
+        </record>
+
+        <record id="servicio_demo_5" model="lalm_veterinario.servicio">
+            <field name="name">Esterilización</field>
+            <field name="codigo">CIR-001</field>
+            <field name="descripcion">Intervención quirúrgica de esterilización</field>
+            <field name="precio">350.00</field>
+            <field name="duracion_minutos">120</field>
+            <field name="categoria">cirugia</field>
+            <field name="activo">True</field>
+        </record>
+
+        <!-- ===== CITAS ===== -->
+        <record id="cita_demo_1" model="lalm_veterinario.cita">
+            <field name="motivo">Revisión periódica y control de vacunas</field>
+            <field name="fecha_cita">2026-01-25 10:30:00</field>
+            <field name="estado">programada</field>
+            <field name="notas">Primera revisión después del verano</field>
+            <field name="mascota_id" ref="mascota_demo_1"/>
+            <field name="servicio_ids" eval="[(6, 0, [ref('servicio_demo_1'), ref('servicio_demo_2')])]"/>
+            <field name="veterinario_id" ref="base.user_admin"/>
+        </record>
+
+        <record id="cita_demo_2" model="lalm_veterinario.cita">
+            <field name="motivo">Aplicación de vacuna trivalente</field>
+            <field name="fecha_cita">2026-01-20 14:00:00</field>
+            <field name="estado">completada</field>
+            <field name="notas">Vacunación completada sin incidencias</field>
+            <field name="servicio_ids" eval="[(6, 0, [ref('servicio_demo_2')])]"/>
+            <field name="mascota_id" ref="mascota_demo_2"/>
+            <field name="veterinario_id" ref="base.user_admin"/>
+        </record>
+
+        <record id="cita_demo_3" model="lalm_veterinario.cita">
+            <field name="motivo">Limpieza dental y revisión oral</field>
+            <field name="fecha_cita">2026-02-01 11:00:00</field>
+            <field name="estado">programada</field>
+            <field name="notas">Presenta presencia de sarro moderado</field>
+            <field name="servicio_ids" eval="[(6, 0, [ref('servicio_demo_3'), ref('servicio_demo_1')])]"/>
+            <field name="mascota_id" ref="mascota_demo_4"/>
+            <field name="veterinario_id" ref="base.user_admin"/>
+        </record>
+    </data>
+</odoo>

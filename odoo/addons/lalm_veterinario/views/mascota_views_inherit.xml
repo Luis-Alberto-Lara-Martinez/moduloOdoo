@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- HERENCIA DE VISTA: Extiende la vista de formulario de Mascota -->
+    <record id="lalm_veterinario_mascota_form_inherit" model="ir.ui.view">
+      <field name="name">Mascota - Form Inherit</field>
+      <field name="model">lalm_veterinario.mascota</field>
+      <field name="inherit_id" ref="lalm_veterinario_mascota_form"/>
+      <field name="arch" type="xml">
+        <!-- Posición: after - Insertar después del campo notas -->
+        <xpath expr="//field[@name='notas']" position="after">
+          <div class="alert alert-info" role="alert" style="margin-top: 10px;">
+            <strong>ℹ Información adicional:</strong> Revisa regularmente el estado de salud de la mascota y mantén actualizado su historial médico.
+          </div>
+        </xpath>
+      </field>
+    </record>
+
+    <!-- HERENCIA CON POSITION REPLACE: Reemplazar un elemento -->
+    <record id="lalm_veterinario_mascota_tree_inherit" model="ir.ui.view">
+      <field name="name">Mascota - Tree Inherit</field>
+      <field name="model">lalm_veterinario.mascota</field>
+      <field name="inherit_id" ref="lalm_veterinario_mascota_tree"/>
+      <field name="arch" type="xml">
+        <!-- Posición: after - Insertar después del elemento encontrado -->
+        <xpath expr="//field[@name='estado']" position="after">
+          <field name="fecha_nacimiento"/>
+        </xpath>
+      </field>
+    </record>
+
+    <!-- HERENCIA CON POSITION ATTRIBUTES: Modificar atributos del elemento -->
+    <record id="lalm_veterinario_mascota_form_attributes" model="ir.ui.view">
+      <field name="name">Mascota - Form Attributes</field>
+      <field name="model">lalm_veterinario.mascota</field>
+      <field name="inherit_id" ref="lalm_veterinario_mascota_form"/>
+      <field name="arch" type="xml">
+        <!-- Posición: attributes - Modificar atributos sin cambiar el contenido -->
+        <xpath expr="//field[@name='peso']" position="attributes">
+          <attribute name="help">Peso en kilogramos. Campo requerido para cálculos veterinarios.</attribute>
+        </xpath>
+      </field>
+    </record>
+  </data>
+</odoo>

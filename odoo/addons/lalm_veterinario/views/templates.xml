@@ -1,0 +1,32 @@
+<odoo>
+    <data>
+        <!-- Plantilla QWeb mínima para informe de Mascota (estructura segura) -->
+        <template id="report_mascota_document">
+            <t t-call="web.html_container">
+                <t t-foreach="docs" t-as="o">
+                    <t t-call="web.external_layout">
+                        <div class="page">
+                            <h2>Ficha de Mascota: <span t-esc="o.name"/></h2>
+                            <table class="table table-sm">
+                                <tr><td><strong>Propietario:</strong></td><td t-esc="o.propietario_id.name or ''"/></tr>
+                                <tr><td><strong>Especie:</strong></td><td t-esc="o.especie or ''"/></tr>
+                                <tr><td><strong>Raza:</strong></td><td t-esc="o.raza or ''"/></tr>
+                                <tr><td><strong>Fecha de Nacimiento:</strong></td><td t-esc="o.fecha_nacimiento or ''"/></tr>
+                                <tr><td><strong>Notas médicas:</strong></td><td t-esc="o.notas or ''"/></tr>
+                            </table>
+                        </div>
+                    </t>
+                </t>
+            </t>
+        </template>
+
+        <!-- Registro de la acción de informe -->
+        <record id="action_report_mascota" model="ir.actions.report">
+            <field name="name">Ficha de Mascota</field>
+            <field name="model">lalm_veterinario.mascota</field>
+            <field name="report_type">qweb-pdf</field>
+            <field name="report_name">lalm_veterinario.report_mascota_document</field>
+            <field name="report_file">lalm_veterinario.report_mascota_document</field>
+        </record>
+    </data>
+</odoo>

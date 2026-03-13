@@ -1,0 +1,16 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_propietario_vet_user,Propietario - Veterinario,model_lalm_veterinario_propietario,lalm_veterinario.group_vet_user,1,1,0,0
+access_propietario_vet_admin,Propietario - Coordinador,model_lalm_veterinario_propietario,lalm_veterinario.group_vet_admin,1,1,1,1
+access_propietario_vip_vet_user,Propietario VIP - Veterinario,model_lalm_veterinario_propietario_vip,lalm_veterinario.group_vet_user,1,1,0,0
+access_propietario_vip_vet_admin,Propietario VIP - Coordinador,model_lalm_veterinario_propietario_vip,lalm_veterinario.group_vet_admin,1,1,1,1
+access_mascota_vet_user,Mascota - Veterinario,model_lalm_veterinario_mascota,lalm_veterinario.group_vet_user,1,1,0,0
+access_mascota_vet_admin,Mascota - Coordinador,model_lalm_veterinario_mascota,lalm_veterinario.group_vet_admin,1,1,1,1
+access_servicio_vet_user,Servicio - Veterinario,model_lalm_veterinario_servicio,lalm_veterinario.group_vet_user,1,1,0,0
+access_servicio_vet_admin,Servicio - Coordinador,model_lalm_veterinario_servicio,lalm_veterinario.group_vet_admin,1,1,1,1
+access_cita_vet_user,Cita - Veterinario,model_lalm_veterinario_cita,lalm_veterinario.group_vet_user,1,1,0,0
+access_cita_vet_admin,Cita - Coordinador,model_lalm_veterinario_cita,lalm_veterinario.group_vet_admin,1,1,1,1
+access_cita_public,Cita - Public,model_lalm_veterinario_cita,,1,0,0,0
+access_mascota_public,Mascota - Public,model_lalm_veterinario_mascota,,1,0,0,0
+access_propietario_public,Propietario - Public,model_lalm_veterinario_propietario,,1,0,0,0
+access_propietario_vip_public,Propietario VIP - Public,model_lalm_veterinario_propietario_vip,,1,0,0,0
+access_servicio_public,Servicio - Public,model_lalm_veterinario_servicio,,1,0,0,0

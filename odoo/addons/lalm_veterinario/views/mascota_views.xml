@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- ===== MASCOTA ===== -->
+    
+    <!-- Tree View para Mascotas -->
+    <record model="ir.ui.view" id="lalm_veterinario_mascota_tree">
+      <field name="name">Mascota - Tree</field>
+      <field name="model">lalm_veterinario.mascota</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="especie"/>
+          <field name="raza"/>
+          <field name="propietario_id"/>
+          <field name="peso"/>
+          <field name="estado"/>
+        </tree>
+      </field>
+    </record>
+
+    <!-- Form View para Mascotas -->
+    <record model="ir.ui.view" id="lalm_veterinario_mascota_form">
+      <field name="name">Mascota - Form</field>
+      <field name="model">lalm_veterinario.mascota</field>
+      <field name="arch" type="xml">
+        <form>
+          <header>
+            <button name="%(lalm_veterinario.action_report_mascota)d" string="Descargar ficha" type="action" class="oe_highlight"/>
+          </header>
+          <sheet>
+            <div class="row">
+              <div class="col-md-4">
+                <field name="foto" widget="image" class="img-responsive"/>
+              </div>
+              <div class="col-md-8">
+                <h1><field name="name"/></h1>
+                <group>
+                  <group>
+                    <field name="especie"/>
+                    <field name="raza"/>
+                    <field name="color"/>
+                    <field name="peso"/>
+                    <field name="fecha_nacimiento"/>
+                  </group>
+                  <group>
+                    <field name="propietario_id"/>
+                    <field name="propietario_vip_id"/>
+                    <field name="microchip"/>
+                    <field name="estado"/>
+                  </group>
+                </group>
+              </div>
+            </div>
+            <field name="notas" placeholder="Notas médicas"/>
+            <notebook>
+              <page string="Citas">
+                <field name="cita_ids" mode="tree">
+                  <tree>
+                    <field name="numero_cita"/>
+                    <field name="fecha_cita"/>
+                    <field name="estado"/>
+                    <field name="veterinario_id"/>
+                  </tree>
+                </field>
+              </page>
+            </notebook>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <!-- Action para Mascotas -->
+    <record model="ir.actions.act_window" id="lalm_veterinario_mascota_action">
+      <field name="name">Mascotas</field>
+      <field name="res_model">lalm_veterinario.mascota</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menú para Mascotas -->
+    <menuitem name="Mascotas" 
+          id="lalm_veterinario.menu_mascota" 
+          parent="lalm_veterinario.menu_root" 
+          action="lalm_veterinario_mascota_action"
+          groups="lalm_veterinario.group_vet_user,lalm_veterinario.group_vet_admin"
+          sequence="30"/>
+
+  </data>
+</odoo>

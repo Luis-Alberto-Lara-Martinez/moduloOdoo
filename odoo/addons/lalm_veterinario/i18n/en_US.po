@@ -1,0 +1,723 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* lalm_veterinario
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0-20251222\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-23 19:05+0000\n"
+"PO-Revision-Date: 2026-01-23 19:05+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_kanban
+msgid "<span>Duración:</span>"
+msgstr "<span>Duration:</span>"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_kanban
+msgid "<span>Precio:</span>"
+msgstr "<span>Price:</span>"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_mascota_form_inherit
+msgid ""
+"<strong>ℹ Información adicional:</strong> Revisa regularmente el estado de "
+"salud de la mascota y mantén actualizado su historial médico."
+msgstr "<strong>ℹ Additional Information:</strong> Regularly review the pet's health status and keep their medical history up to date."
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__activo
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__estado__activo
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_kanban
+msgid "Activo"
+msgstr "Active"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Activos"
+msgstr "Active"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Agrupar por"
+msgstr "Group by"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__especie__ave
+msgid "Ave"
+msgstr "Bird"
+
+#. module: lalm_veterinario
+#: model:ir.model,name:lalm_veterinario.model_lalm_veterinario_beneficio_vip
+msgid "Beneficio VIP - Historial"
+msgstr "VIP Benefit - History"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_cita__estado__cancelada
+msgid "Cancelada"
+msgstr "Cancelled"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "Canceladas"
+msgstr "Cancelled"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__cantidad_pacientes
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__cantidad_pacientes
+msgid "Cantidad de Pacientes"
+msgstr "Number of Patients"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__categoria
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Categoría"
+msgstr "Category"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_servicio__categoria__cirugia
+msgid "Cirugía"
+msgstr "Surgery"
+
+#. module: lalm_veterinario
+#: model:ir.model,name:lalm_veterinario.model_lalm_veterinario_cita
+msgid "Cita Veterinaria"
+msgstr "Veterinary Appointment"
+
+#. module: lalm_veterinario
+#: model:ir.actions.act_window,name:lalm_veterinario.lalm_veterinario_cita_action
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__cita_ids
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__cita_ids
+#: model:ir.ui.menu,name:lalm_veterinario.menu_cita
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_mascota_form
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_form
+msgid "Citas"
+msgstr "Appointments"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_calendar
+msgid "Citas Veterinarias"
+msgstr "Veterinary Appointments"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__ciudad
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__ciudad
+msgid "Ciudad"
+msgstr "City"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__es_vip
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__es_vip
+msgid "Cliente VIP"
+msgstr "VIP Client"
+
+#. module: lalm_veterinario
+#: model:ir.ui.menu,name:lalm_veterinario.menu_root
+msgid "Clínica Veterinaria"
+msgstr "Veterinary Clinic"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__color
+msgid "Color"
+msgstr "Color"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_cita__estado__completada
+msgid "Completada"
+msgstr "Completed"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "Completadas"
+msgstr "Completed"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_servicio__categoria__consulta
+msgid "Consulta"
+msgstr "Consultation"
+
+#. module: lalm_veterinario
+#: model:res.groups,name:lalm_veterinario.group_vet_admin
+msgid "Coordinador Clínica"
+msgstr "Clinic Coordinator"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__create_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__create_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__create_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__create_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__create_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__create_uid
+msgid "Created by"
+msgstr "Created by"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__create_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__create_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__create_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__create_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__create_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__create_date
+msgid "Created on"
+msgstr "Created on"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario__fecha_afiliacion_vip
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__fecha_afiliacion_vip
+msgid "Cuándo se hizo cliente VIP"
+msgstr "When they became a VIP client"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__codigo
+msgid "Código"
+msgstr "Code"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__codigo_postal
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__codigo_postal
+msgid "Código Postal"
+msgstr "Postal Code"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__dni
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__dni
+msgid "DNI"
+msgstr "ID Number"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__descripcion
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__descripcion
+msgid "Descripción"
+msgstr "Description"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_form
+msgid "Descripción del servicio"
+msgstr "Service description"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_beneficio_vip__tipo_beneficio__descuento
+msgid "Descuento Especial"
+msgstr "Special Discount"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__descuento_acumulado
+msgid "Descuento Total Acumulado ($)"
+msgstr "Total Accumulated Discount ($)"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__descuento_vip
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__descuento_vip
+msgid "Descuento VIP (%)"
+msgstr "VIP Discount (%)"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__direccion
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__direccion
+msgid "Dirección"
+msgstr "Address"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_propietario_form
+msgid "Dirección completa"
+msgstr "Full address"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__display_name
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__display_name
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__display_name
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__display_name
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__display_name
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__display_name
+msgid "Display Name"
+msgstr "Display Name"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__duracion_minutos
+msgid "Duración (minutos)"
+msgstr "Duration (minutes)"
+
+#. module: lalm_veterinario
+#: model:ir.model.constraint,message:lalm_veterinario.constraint_lalm_veterinario_propietario_email_unique
+#: model:ir.model.constraint,message:lalm_veterinario.constraint_lalm_veterinario_propietario_vip_email_unique
+msgid "El email debe ser único"
+msgstr "Email must be unique"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__email
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__email
+msgid "Email"
+msgstr "Email"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__especie
+msgid "Especie"
+msgstr "Species"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__estado
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__estado
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Estado"
+msgstr "Status"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_servicio__categoria__estetica
+msgid "Estética"
+msgstr "Grooming"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__estado__fallecido
+msgid "Fallecido"
+msgstr "Deceased"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__fecha_beneficio
+msgid "Fecha"
+msgstr "Date"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__fecha_afiliacion_vip
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__fecha_afiliacion_vip
+msgid "Fecha de Afiliación VIP"
+msgstr "VIP Membership Date"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__fecha_nacimiento
+msgid "Fecha de Nacimiento"
+msgstr "Birth Date"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__fecha_registro
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__fecha_registro
+msgid "Fecha de Registro"
+msgstr "Registration Date"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__fecha_proximo_beneficio
+msgid "Fecha del próximo beneficio según nivel"
+msgstr "Next benefit date based on level"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__fecha_cita
+msgid "Fecha y Hora de la Cita"
+msgstr "Appointment Date and Time"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__foto
+msgid "Foto de la Mascota"
+msgstr "Pet Photo"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_gantt
+msgid "Gantt de Citas"
+msgstr "Appointments Gantt"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__especie__gato
+msgid "Gato"
+msgstr "Cat"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__historial_beneficios_ids
+msgid "Historial de Beneficios"
+msgstr "Benefits History"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__id
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__id
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__id
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__id
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__id
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__id
+msgid "ID"
+msgstr "ID"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__imagen
+msgid "Imagen"
+msgstr "Image"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__estado__inactivo
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_kanban
+msgid "Inactivo"
+msgstr "Inactive"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Inactivos"
+msgstr "Inactive"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_propietario_form
+msgid "Información VIP (Opcional)"
+msgstr "VIP Information (Optional)"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__write_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__write_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__write_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__write_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__write_uid
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__write_uid
+msgid "Last Updated by"
+msgstr "Last Updated by"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__write_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__write_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__write_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__write_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__write_date
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__write_date
+msgid "Last Updated on"
+msgstr "Last Updated on"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario__es_vip
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__es_vip
+msgid "Marca este propietario como cliente VIP"
+msgstr "Mark this owner as a VIP client"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__mascota_id
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "Mascota"
+msgstr "Pet"
+
+#. module: lalm_veterinario
+#: model:ir.model,name:lalm_veterinario.model_lalm_veterinario_mascota
+msgid "Mascota (Paciente)"
+msgstr "Pet (Patient)"
+
+#. module: lalm_veterinario
+#: model:ir.actions.act_window,name:lalm_veterinario.lalm_veterinario_mascota_action
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__mascota_ids
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__mascota_ids
+#: model:ir.ui.menu,name:lalm_veterinario.menu_mascota
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_propietario_form
+msgid "Mascotas"
+msgstr "Pets"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__motivo
+msgid "Motivo de la Cita"
+msgstr "Appointment Reason"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_form
+msgid "Motivo de la cita"
+msgstr "Appointment reason"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__nivel_vip
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__nivel_vip
+msgid "Nivel VIP"
+msgstr "VIP Level"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario__nivel_vip
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__nivel_vip
+msgid "Nivel de membresía VIP"
+msgstr "VIP membership level"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_cita__estado__no_asistio
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "No asistió"
+msgstr "Did not attend"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__name
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__name
+msgid "Nombre Completo"
+msgstr "Full Name"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__name
+msgid "Nombre de la Mascota"
+msgstr "Pet Name"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__name
+msgid "Nombre del Servicio"
+msgstr "Service Name"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Nombre o Código"
+msgstr "Name or Code"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__notas
+msgid "Notas Adicionales"
+msgstr "Additional Notes"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__notas
+msgid "Notas Médicas"
+msgstr "Medical Notes"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__notas_vip
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__notas_vip
+msgid "Notas VIP"
+msgstr "VIP Notes"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_form
+msgid "Notas adicionales"
+msgstr "Additional notes"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario__notas_vip
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__notas_vip
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_propietario_form
+msgid "Notas especiales para clientes VIP"
+msgstr "Special notes for VIP clients"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_mascota_form
+msgid "Notas médicas"
+msgstr "Medical notes"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__numero_cita
+msgid "Número de Cita"
+msgstr "Appointment Number"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__microchip
+msgid "Número de Microchip"
+msgstr "Microchip Number"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "Número o Mascota"
+msgstr "Number or Pet"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_beneficio_vip__tipo_beneficio__otro
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__especie__otro
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_servicio__categoria__otro
+msgid "Otro"
+msgstr "Other"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_mascota__especie__perro
+msgid "Perro"
+msgstr "Dog"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__peso
+msgid "Peso (kg)"
+msgstr "Weight (kg)"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_mascota_form_attributes
+msgid "Peso en kilogramos. Campo requerido para cálculos veterinarios."
+msgstr "Weight in kilograms. Required field for veterinary calculations."
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario__descuento_vip
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__descuento_vip
+msgid "Porcentaje de descuento según nivel VIP"
+msgstr "Discount percentage based on VIP level"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Precio 100-200"
+msgstr "Price 100-200"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Precio < 100"
+msgstr "Price < 100"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_search
+msgid "Precio > 200"
+msgstr "Price > 200"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_servicio__precio
+msgid "Precio Base"
+msgstr "Base Price"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__precio_total
+msgid "Precio Total"
+msgstr "Total Price"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_cita__estado__programada
+msgid "Programada"
+msgstr "Scheduled"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "Programadas"
+msgstr "Scheduled"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__propietario_id
+msgid "Propietario"
+msgstr "Owner"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__propietario_vip_id
+msgid "Propietario VIP"
+msgstr "VIP Owner"
+
+#. module: lalm_veterinario
+#: model:ir.model,name:lalm_veterinario.model_lalm_veterinario_propietario_vip
+msgid "Propietario VIP - Programa de Fidelización"
+msgstr "VIP Owner - Loyalty Program"
+
+#. module: lalm_veterinario
+#: model:ir.model,name:lalm_veterinario.model_lalm_veterinario_propietario
+msgid "Propietario de mascotas"
+msgstr "Pet Owner"
+
+#. module: lalm_veterinario
+#: model:ir.actions.act_window,name:lalm_veterinario.lalm_veterinario_propietario_action
+#: model:ir.ui.menu,name:lalm_veterinario.menu_propietario
+msgid "Propietarios"
+msgstr "Owners"
+
+#. module: lalm_veterinario
+#: model:ir.ui.menu,name:lalm_veterinario.menu_propietario_vip
+msgid "VIP"
+msgstr "VIP"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__fecha_proximo_beneficio
+msgid "Próximo Beneficio VIP"
+msgstr "Next VIP Benefit"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__puntos_fidelizacion
+msgid "Puntos acumulados para futuras compras"
+msgstr "Accumulated points for future purchases"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__puntos_fidelizacion
+msgid "Puntos de Fidelización"
+msgstr "Loyalty Points"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_beneficio_vip__tipo_beneficio__puntos_citas
+msgid "Puntos por Citas"
+msgstr "Appointment Points"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_mascota__raza
+msgid "Raza"
+msgstr "Breed"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_beneficio_vip__tipo_beneficio__regalo
+msgid "Regalo"
+msgstr "Gift"
+
+#. module: lalm_veterinario
+#: model:ir.model,name:lalm_veterinario.model_lalm_veterinario_servicio
+msgid "Servicio Veterinario"
+msgstr "Veterinary Service"
+
+#. module: lalm_veterinario
+#: model:ir.actions.act_window,name:lalm_veterinario.lalm_veterinario_servicio_action
+#: model:ir.ui.menu,name:lalm_veterinario.menu_servicio
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_form
+msgid "Servicios"
+msgstr "Services"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__servicio_ids
+msgid "Servicios Realizados"
+msgstr "Services Performed"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario__telefono
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_propietario_vip__telefono
+msgid "Teléfono"
+msgstr "Phone"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__tipo_beneficio
+msgid "Tipo de Beneficio"
+msgstr "Benefit Type"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_propietario_vip__descuento_acumulado
+msgid "Total de dinero ahorrado en descuentos VIP"
+msgstr "Total money saved on VIP discounts"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_beneficio_vip__tipo_beneficio__upgrade_nivel
+msgid "Upgrade de Nivel"
+msgstr "Level Upgrade"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__usado
+msgid "Usado"
+msgstr "Used"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_propietario__nivel_vip__bronce
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_propietario_vip__nivel_vip__bronce
+msgid "VIP Bronce"
+msgstr "VIP Bronze"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_propietario__nivel_vip__oro
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_propietario_vip__nivel_vip__oro
+msgid "VIP Oro"
+msgstr "VIP Gold"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_propietario__nivel_vip__plata
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_propietario_vip__nivel_vip__plata
+msgid "VIP Plata"
+msgstr "VIP Silver"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields.selection,name:lalm_veterinario.selection__lalm_veterinario_servicio__categoria__vacuna
+msgid "Vacuna"
+msgstr "Vaccination"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_beneficio_vip__valor
+msgid "Valor ($)"
+msgstr "Value ($)"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,help:lalm_veterinario.field_lalm_veterinario_beneficio_vip__valor
+msgid "Valor monetario o puntos del beneficio"
+msgstr "Monetary value or benefit points"
+
+#. module: lalm_veterinario
+#: model:res.groups,name:lalm_veterinario.group_vet_user
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_cita_search
+msgid "Veterinario"
+msgstr "Veterinarian"
+
+#. module: lalm_veterinario
+#: model:ir.model.fields,field_description:lalm_veterinario.field_lalm_veterinario_cita__veterinario_id
+msgid "Veterinario Responsable"
+msgstr "Responsible Veterinarian"
+
+#. module: lalm_veterinario
+#: model_terms:ir.ui.view,arch_db:lalm_veterinario.lalm_veterinario_servicio_kanban
+msgid "min"
+msgstr "min"

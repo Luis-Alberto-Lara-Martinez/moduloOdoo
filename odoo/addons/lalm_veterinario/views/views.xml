@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- Menú principal de la aplicación -->
+    <menuitem name="Clínica Veterinaria" id="lalm_veterinario.menu_root" groups="lalm_veterinario.group_vet_user,lalm_veterinario.group_vet_admin"/>
+  </data>
+</odoo>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <!-- ===== CITA ===== -->
+    
+    <!-- Tree View para Citas -->
+    <record model="ir.ui.view" id="lalm_veterinario_cita_tree">
+      <field name="name">Cita - Tree</field>
+      <field name="model">lalm_veterinario.cita</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="numero_cita"/>
+          <field name="mascota_id"/>
+          <field name="fecha_cita"/>
+          <field name="veterinario_id"/>
+          <field name="estado"/>
+          <field name="precio_total"/>
+        </tree>
+      </field>
+    </record>
+
+    <!-- Form View para Citas -->
+    <record model="ir.ui.view" id="lalm_veterinario_cita_form">
+      <field name="name">Cita - Form</field>
+      <field name="model">lalm_veterinario.cita</field>
+      <field name="arch" type="xml">
+        <form>
+          <sheet>
+            <h1><field name="numero_cita"/></h1>
+            <group>
+              <group>
+                <field name="mascota_id"/>
+                <field name="fecha_cita"/>
+                <field name="estado"/>
+              </group>
+              <group>
+                <field name="veterinario_id"/>
+                <field name="precio_total"/>
+              </group>
+            </group>
+            <field name="motivo" placeholder="Motivo de la cita"/>
+            <field name="notas" placeholder="Notas adicionales"/>
+            <notebook>
+              <page string="Servicios">
+                <field name="servicio_ids" mode="tree">
+                  <tree>
+                    <field name="name"/>
+                    <field name="categoria"/>
+                    <field name="precio"/>
+                  </tree>
+                </field>
+              </page>
+            </notebook>
+          </sheet>
+        </form>
+      </field>
+    </record>
+
+    <!-- Action para Citas -->
+    <record model="ir.actions.act_window" id="lalm_veterinario_cita_action">
+      <field name="name">Citas</field>
+      <field name="res_model">lalm_veterinario.cita</field>
+      <field name="view_mode">calendar,gantt,tree,form</field>
+    </record>
+
+    <!-- Vista Calendario para Citas -->
+    <record model="ir.ui.view" id="lalm_veterinario_cita_calendar">
+      <field name="name">Cita - Calendar</field>
+      <field name="model">lalm_veterinario.cita</field>
+      <field name="arch" type="xml">
+        <calendar date_start="fecha_cita" date_stop="fecha_cita" string="Citas Veterinarias" color="estado">
+          <field name="numero_cita"/>
+          <field name="mascota_id"/>
+          <field name="veterinario_id"/>
+          <field name="estado"/>
+        </calendar>
+      </field>
+    </record>
+
+    <!-- Vista Gantt para Citas -->
+    <record model="ir.ui.view" id="lalm_veterinario_cita_gantt">
+      <field name="name">Cita - Gantt</field>
+      <field name="model">lalm_veterinario.cita</field>
+      <field name="arch" type="xml">
+        <gantt date_start="fecha_cita" date_stop="fecha_cita" string="Gantt de Citas" 
+               default_group_by="veterinario_id" color="estado" progress="0">
+          <field name="numero_cita"/>
+          <field name="mascota_id"/>
+          <field name="estado"/>
+        </gantt>
+      </field>
+    </record>
+
+    <!-- Search View para Citas -->
+    <record model="ir.ui.view" id="lalm_veterinario_cita_search">
+      <field name="name">Cita - Search</field>
+      <field name="model">lalm_veterinario.cita</field>
+      <field name="arch" type="xml">
+        <search>
+          <field name="numero_cita" string="Número o Mascota" filter_domain="['|', ('numero_cita', 'ilike', self), ('mascota_id', 'ilike', self)]"/>
+          <field name="mascota_id"/>
+          <field name="veterinario_id"/>
+          <field name="estado"/>
+          
+          <separator/>
+          
+          <filter name="filter_programada" string="Programadas" domain="[('estado', '=', 'programada')]"/>
+          <filter name="filter_completada" string="Completadas" domain="[('estado', '=', 'completada')]"/>
+          <filter name="filter_cancelada" string="Canceladas" domain="[('estado', '=', 'cancelada')]"/>
+          <filter name="filter_no_asistio" string="No asistió" domain="[('estado', '=', 'no_asistio')]"/>
+          
+          <separator/>
+          
+          <group expand="0" string="Agrupar por">
+            <filter name="group_estado" string="Estado" context="{'group_by': 'estado'}"/>
+            <filter name="group_veterinario" string="Veterinario" context="{'group_by': 'veterinario_id'}"/>
+            <filter name="group_mascota" string="Mascota" context="{'group_by': 'mascota_id'}"/>
+          </group>
+        </search>
+      </field>
+    </record>
+
+    <!-- Menú para Citas -->
+    <menuitem name="Citas" 
+          id="lalm_veterinario.menu_cita" 
+          parent="lalm_veterinario.menu_root" 
+          action="lalm_veterinario_cita_action"
+          groups="lalm_veterinario.group_vet_user,lalm_veterinario.group_vet_admin"
+          sequence="50"/>
+
+  </data>
+</odoo>
